@@ -29,12 +29,12 @@ validated with Zod. The API key stays in memory for the tab.
 ```bash
 npm install
 npm run dev      # http://localhost:5173
-npm test         # Vitest: parser, every check, report, mocked Claude review
+npm test         # Vitest: parser, every check, real-file fixtures, report, mocked Claude review
 npm run build
 ```
 
 The three sample buttons build small files with planted problems in memory, so the app can
-be tried without your own files. The parser has also been checked against files written by
+be tried without your own files. The parser is also tested against files written by
 python-docx and openpyxl.
 
 ## Layout
